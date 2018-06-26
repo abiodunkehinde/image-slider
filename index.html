@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Image Slider</title>
+  <style>
+    body { background: #2c3e50; height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; margin: 0; }
+    .slider { width: 400px; height: 250px; overflow: hidden; border-radius: 16px; position: relative; }
+    .slides { display: flex; width: 300%; animation: slide 9s infinite; }
+    .slide { width: 400px; height: 250px; background-size: cover; }
+    @keyframes slide { 0%,30% { transform: translateX(0); } 33%,63% { transform: translateX(-400px); } 66%,100% { transform: translateX(-800px); } }
+  </style>
+</head>
+<body>
+  <div class="slider">
+    <div class="slides">
+      <div class="slide" style="background:linear-gradient(45deg,#ff6b6b,#feca57);"></div>
+      <div class="slide" style="background:linear-gradient(45deg,#48dbfb,#ff9ff3);"></div>
+      <div class="slide" style="background:linear-gradient(45deg,#1dd1a1,#5f27cd);"></div>
+    </div>
+  </div>
+</body>
+</html>
